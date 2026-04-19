@@ -19,6 +19,8 @@ struct Player {
     std::vector<GameLog> recent_games;
 
     std::string full_name() const {
-        return first_name + " " + last_name;
+        return first_name;
     }
 };
+
+std::vector<Player> load_players(const std::string& csv_path);

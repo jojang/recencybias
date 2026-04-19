@@ -1,0 +1,5 @@
+resources/
+build/
+*.o
+*.exe
+.DS_Store

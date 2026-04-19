@@ -9,7 +9,6 @@ include_directories(include third_party)
 
 add_executable(nba-guesser
     src/main.cpp
-    src/api.cpp
     src/player.cpp
     src/game.cpp
 )
